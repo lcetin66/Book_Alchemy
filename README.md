@@ -84,4 +84,4 @@
 ---
 *Developed with ❤️ for book lovers.*
 
-MSTI Project
+MSTI Project by CETIN
